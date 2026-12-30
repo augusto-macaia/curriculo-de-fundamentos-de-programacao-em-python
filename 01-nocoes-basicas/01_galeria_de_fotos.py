@@ -1,3 +1,9 @@
+"""
+Projeto 01: Galeria de Fotos
+Descrição: Neste workshop, escreve-se código Python para exibir uma galeria de fotos
+no terminal.
+"""
+
 # Python program to display a photo gallery in the terminal
 print('-' * 34)
 print('\nWelcome to my Python Photo Gallery\n')
