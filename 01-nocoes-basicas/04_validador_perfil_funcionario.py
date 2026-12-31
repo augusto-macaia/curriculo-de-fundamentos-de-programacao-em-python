@@ -1,6 +1,6 @@
 """
 Projeto 04: Validador de Perfil de Funcionário
-Descrição: Neste workshop, cria-se um validador de perfil de funcionário que utiliza
+Descrição: Neste workshop, desenvolve-se um validador de perfil de funcionário que utiliza 
 métodos de string em Python para limpar, verificar e formatar dados.
 """
 email = 'alice.johnson@company.com'
