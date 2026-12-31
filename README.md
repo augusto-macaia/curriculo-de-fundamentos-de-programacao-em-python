@@ -25,20 +25,20 @@
 
 ### 🧭 Projetos e Exercícios Práticos
 
-
 | # | Atividade | Ficheiro | Tipo |
 | :--- | :--- | :--- | :--- |
-| *01* | Crie uma galeria de fotos em Python | [`01_galeria_de_fotos.py`](./01-nocoes-basicas/01_galeria_de_fotos.py) | 🛠️ Workshop |
-| *02* | Construa uma impressora de boletins escolares | [`02_impressora_boletins_escolares.py`](./01-nocoes-basicas/02_impressora_boletins_escolares.py) | 🛠️ Workshop |
-| *03* | Crie um gerador de perfis de funcionários | [`03_gerador_perfis_funcionarios.py`](./01-nocoes-basicas/03_gerador_perfis_funcionarios.py) | 🛠️ Workshop |
-| *04* | Crie um validador de perfil de funcionário | [`04_validador_perfil_funcionario.py`](./01-nocoes-basicas/04_validador_perfil_funcionario.py) | 🛠️ Workshop |
-| *05* | Construa um divisor de contas | [`05_divisor_de_contas.py`](./01-nocoes-basicas/05_divisor_de_contas.py) | 🛠️ Workshop |
-| *06* | Crie uma calculadora de reserva de ingressos de cinema | [`06_calculadora_ingressos_cinema.py`](./01-nocoes-basicas/06_calculadora_ingressos_cinema.py) | 🛠️ Workshop |
-| *07* | Crie um planejador de clima para viagens | [`07_planejador_clima_viagens.py`](./01-nocoes-basicas/07_planejador_clima_viagens.py) | 🧪 Lab |
-| *08* | Crie um rastreador de inventário de cozinha | [`08_rastreador_inventario_cozinha.py`](./01-nocoes-basicas/08_rastreador_inventario_cozinha.py) | 🛠️ Workshop |
-| *09* | Criar uma função de desconto para aplicação | [`09_funcao_desconto_aplicacao.py`](./01-nocoes-basicas/09_funcao_desconto_aplicacao.py) | 🧪 Lab |
-| *10* | Construa uma Cifra de César | [`10_cifra_de_cesar.py`](./01-nocoes-basicas/10_cifra_de_cesar.py) | 🛠️ Workshop |
-| *11* | Crie um personagem de RPG | [`11_personagem_rpg.py`](./01-nocoes-basicas/11_personagem_rpg.py) | 🧪 Lab |
+| *01* | Crie uma galeria de fotos em Python | [`01_galeria_de_fotos.py`](./01-nocoes-basicas/01_galeria_de_fotos.py) | 🛠️&nbsp;Workshop |
+| *02* | Construa uma impressora de boletins escolares | [`02_impressora_boletins_escolares.py`](./01-nocoes-basicas/02_impressora_boletins_escolares.py) | 🛠️&nbsp;Workshop |
+| *03* | Crie um gerador de perfis de funcionários | [`03_gerador_perfis_funcionarios.py`](./01-nocoes-basicas/03_gerador_perfis_funcionarios.py) | 🛠️&nbsp;Workshop |
+| *04* | Crie um validador de perfil de funcionário | [`04_validador_perfil_funcionario.py`](./01-nocoes-basicas/04_validador_perfil_funcionario.py) | 🛠️&nbsp;Workshop |
+| *05* | Construa um divisor de contas | [`05_divisor_de_contas.py`](./01-nocoes-basicas/05_divisor_de_contas.py) | 🛠️&nbsp;Workshop |
+| *06* | Crie uma calculadora de reserva de ingressos de cinema | [`06_calculadora_ingressos_cinema.py`](./01-nocoes-basicas/06_calculadora_ingressos_cinema.py) | 🛠️&nbsp;Workshop |
+| *07* | Crie um planejador de clima para viagens | [`07_planejador_clima_viagens.py`](./01-nocoes-basicas/07_planejador_clima_viagens.py) | 🧪&nbsp;Lab |
+| *08* | Crie um rastreador de inventário de cozinha | [`08_rastreador_inventario_cozinha.py`](./01-nocoes-basicas/08_rastreador_inventario_cozinha.py) | 🛠️&nbsp;Workshop |
+| *09* | Criar uma função de desconto para aplicação | [`09_funcao_desconto_aplicacao.py`](./01-nocoes-basicas/09_funcao_desconto_aplicacao.py) | 🧪&nbsp;Lab |
+| *10* | Construa uma Cifra de César | [`10_cifra_de_cesar.py`](./01-nocoes-basicas/10_cifra_de_cesar.py) | 🛠️&nbsp;Workshop |
+| *11* | Crie um personagem de RPG | [`11_personagem_rpg.py`](./01-nocoes-basicas/11_personagem_rpg.py) | 🧪&nbsp;Lab |
+
 
 
 
