@@ -21,7 +21,7 @@
 > Projetos independentes onde aplico o que aprendi para desenvolver soluções do zero,
 > ganhando experiência prática na criação de programas e na resolução de problemas sem guia.
 
-## 01. Noções Básicas
+## 01. Noções Básicas de Python
 
 ### 🧭 Projetos e Exercícios Práticos
 
