@@ -14,11 +14,12 @@
 > Os exercícios práticos deste repositório dividem-se em duas categorias, seguindo a metodologia do freeCodeCamp:
 >
 > #### 🛠️ Oficina (*Workshop*)
-> Projetos guiados passo a passo, ideais para aprender e praticar novos conceitos na prática.
+> Exercícios práticos guiados, ideais para aprender, dominar conceitos e construir pequenas ferramentas,
+> demonstrando a compreensão da sintaxe da linguagem.
 >
 > #### 🧪 Laboratório (*Lab*)
-> Desafios independentes onde aplico o que aprendi para resolver problemas do zero, sem instruções passo a passo.
-
+> Projetos independentes onde aplico o que aprendi para desenvolver soluções do zero,
+> ganhando experiência prática na criação de programas e na resolução de problemas sem guia.
 
 ## 01. Noções Básicas
 
