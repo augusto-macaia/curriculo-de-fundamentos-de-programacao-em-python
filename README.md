@@ -1,10 +1,12 @@
 # 🐍 Currículo de Fundamentos de Programação em Python
 
+> [!NOTE]
 > *Portefólio de projetos práticos desenvolvidos em Python.*
- 
+>
 > **Instituição:** [freeCodeCamp](https://freecodecamp.org)
- 
-> **Nota sobre o idioma:** Embora a documentação e a organização deste repositório estejam em português, o código-fonte (variáveis, funções e estruturas) está escrito em inglês. Esta escolha segue as boas práticas internacionais de programação e reflete o idioma original do currículo da freeCodeCamp.
+>
+> **Nota sobre o idioma:** Embora a documentação e a organização deste repositório estejam em português, o código-fonte (variáveis, funções e estruturas) está escrito em inglês. Esta escolha segue as boas práticas internacionais de programação e reflete o idioma original do currículo do freeCodeCamp.
+
 ---
 ### 💡 Como o curso está estruturado
 
