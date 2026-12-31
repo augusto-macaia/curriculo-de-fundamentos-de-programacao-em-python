@@ -1,7 +1,8 @@
 """
 Projeto 05: Divisor de Contas
-Descrição: Neste workshop, trabalho com números e operações matemáticas para construir uma calculadora de divisão de contas. 
-Essa ferramenta calculará quanto cada pessoa deve pagar após a soma dos custos da refeição e da gorjeta.
+Descrição: Neste workshop, trabalho com números e operações matemáticas para construir
+uma calculadora de divisão de contas. Essa ferramenta calculará quanto cada pessoa
+deve pagar após a soma dos custos da refeição e da gorjeta.
 """
 
 running_total = 0
