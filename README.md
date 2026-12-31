@@ -9,9 +9,9 @@
 
 ---
 > [!TIP]
-> ### Como o curso está estruturado
+> ### Organização do repositório
 >
-> Os exercícios práticos deste repositório dividem-se em duas categorias, seguindo a metodologia do freeCodeCamp:
+> As atividades deste repositório dividem-se em duas categorias, seguindo a metodologia do freeCodeCamp:
 >
 > #### 🛠️ Oficina (*Workshop*)
 > Exercícios práticos guiados, ideais para aprender, dominar conceitos e construir pequenas ferramentas,
