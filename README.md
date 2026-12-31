@@ -8,12 +8,16 @@
 > **Nota sobre o idioma:** Embora a documentação e a organização deste repositório estejam em português, o código-fonte (variáveis, funções e estruturas) está escrito em inglês. Esta escolha segue as boas práticas internacionais de programação e reflete o idioma original do currículo do freeCodeCamp.
 
 ---
-### 💡 Como o curso está estruturado
-
-Os exercícios práticos deste repositório dividem-se em duas categorias, seguindo a metodologia do freeCodeCamp:
-
-* **🛠️ Oficina (*Workshop*):** Projetos guiados passo a passo, ideais para aprender e praticar novos conceitos na prática.
-* **🧪 Laboratório (*Lab*):** Desafios independentes onde aplico o que aprendi para resolver problemas do zero, sem instruções passo a passo.
+> [!TIP]
+> ### Como o curso está estruturado
+>
+> Os exercícios práticos deste repositório dividem-se em duas categorias, seguindo a metodologia do freeCodeCamp:
+>
+> #### 🛠️ Oficina (*Workshop*)
+> Projetos guiados passo a passo, ideais para aprender e praticar novos conceitos na prática.
+>
+> #### 🧪 Laboratório (*Lab*)
+> Desafios independentes onde aplico o que aprendi para resolver problemas do zero, sem instruções passo a passo.
 
 
 ## 01. Noções Básicas
