@@ -38,6 +38,18 @@
 | *09* | Criar uma função de desconto para aplicação | [`09_funcao_desconto_aplicacao.py`](./01-nocoes-basicas/09_funcao_desconto_aplicacao.py) | 🧪&nbsp;Lab |
 | *10* | Construa uma Cifra de César | [`10_cifra_de_cesar.py`](./01-nocoes-basicas/10_cifra_de_cesar.py) | 🛠️&nbsp;Workshop |
 | *11* | Crie um personagem de RPG | [`11_personagem_rpg.py`](./01-nocoes-basicas/11_personagem_rpg.py) | 🧪&nbsp;Lab |
+## 02. Loops e Sequências
+
+### 🎯 Projetos e Exercícios Práticos
+
+| # | Atividade | Ficheiro | Tipo |
+| :--- | :--- | :--- | :--- |
+| *01* | Crie um planejador de programa de concertos | [`01_planejador_programa_concertos.py`](./02-loops-e-sequencias/01_planejador_programa_concertos.py) | 🛠️&nbsp;Workshop |
+| *02* | Criar um verificador de versões | [`02_verificador_versoes.py`](./02-loops-e-sequencias/02_verificador_versoes.py) | 🛠️&nbsp;Workshop |
+| *03* | Construa um extrator de PIN | [`03_extrator_pin.py`](./02-loops-e-sequencias/03_extrator_pin.py) | 🛠️&nbsp;Workshop |
+| *04* | Construa um simulador de elevador | [`04_simulador_elevador.py`](./02-loops-e-sequencias/04_simulador_elevador.py) | 🛠️&nbsp;Workshop |
+| *05* | Crie um gerador de padrões numéricos | [`05_gerador_padroes_numericos.py`](./02-loops-e-sequencias/05_gerador_padroes_numericos.py) | 🧪&nbsp;Lab |
+| *06* | Crie um limpador de dados de sensores | [`06_limpador_dados_sensores.py`](./02-loops-e-sequencias/06_limpador_dados_sensores.py) | 🛠️&nbsp;Workshop |
 
 
 
