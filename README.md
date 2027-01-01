@@ -59,7 +59,7 @@
 
 | # | Atividade | Ficheiro | Tipo |
 | :--- | :--- | :--- | :--- |
-| *01* | Crie uma agenda de contatos | [`01_agenda_contatos.py`](./03-dicionarios-e-conjuntos/01_agenda_contatos.py) | 🛠️&nbsp;Workshop |
+| *01* | Crie uma agenda de contactos | [`01_agenda_contatos.py`](./03-dicionarios-e-conjuntos/01_agenda_contatos.py) | 🛠️&nbsp;Workshop |
 
 
 
