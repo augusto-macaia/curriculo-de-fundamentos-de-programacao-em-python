@@ -63,7 +63,7 @@
 
 ## 04. Módulos e Biblioteca Padrão
 
-### 💻 Projetos e Exercícios Práticos
+### 📐 Projetos e Exercícios Práticos
 
 | # | Atividade | Ficheiro | Tipo |
 | :--- | :--- | :--- | :--- |
