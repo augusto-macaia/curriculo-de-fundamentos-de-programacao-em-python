@@ -1,4 +1,6 @@
 # 🐍 Currículo de Fundamentos de Programação em Python
+![Currículo de Fundamentos de Programação em Python](banner-python.png.jpg)
+
 
 > [!NOTE]
 > *Portefólio de projetos práticos desenvolvidos em Python.*
