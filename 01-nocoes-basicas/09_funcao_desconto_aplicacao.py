@@ -1,0 +1,21 @@
+"""
+Projeto 09: Função de Desconto de Aplicação
+Descrição: Neste laboratório, escrevero uma função que calcula o preço final
+de um item após a aplicação de um desconto percentual.
+"""
+
+def apply_discount(price, discount):
+    if not isinstance(price, (int, float)) or isinstance(price, bool):
+        return "The price should be a number"
+    
+    if not isinstance(discount, (int, float)) or isinstance(discount, bool):
+        return "The discount should be a number"
+    
+    if price <= 0:
+        return "The price should be greater than 0"
+    
+    if discount < 0 or discount > 100:
+        return "The discount should be between 0 and 100"
+    
+    discount_amount = price * (discount / 100)
+    return price - discount_amount
