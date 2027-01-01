@@ -25,7 +25,7 @@
 
 ## 01. Noções Básicas de Python
 
-### 🧭 Projetos e Exercícios Práticos
+### 🧱 Projetos e Exercícios Práticos
 
 | # | Atividade | Ficheiro | Tipo |
 | :--- | :--- | :--- | :--- |
@@ -52,6 +52,15 @@
 | *04* | Construa um simulador de elevador | [`04_simulador_elevador.py`](./02-loops-e-sequencias/04_simulador_elevador.py) | 🛠️&nbsp;Workshop |
 | *05* | Crie um gerador de padrões numéricos | [`05_gerador_padroes_numericos.py`](./02-loops-e-sequencias/05_gerador_padroes_numericos.py) | 🧪&nbsp;Lab |
 | *06* | Crie um limpador de dados de sensores | [`06_limpador_dados_sensores.py`](./02-loops-e-sequencias/06_limpador_dados_sensores.py) | 🛠️&nbsp;Workshop |
+
+## 03. Dicionários e Conjuntos
+
+### 🧩 Projetos e Exercícios Práticos
+
+| # | Atividade | Ficheiro | Tipo |
+| :--- | :--- | :--- | :--- |
+| *01* | Crie uma agenda de contatos | [`01_agenda_contatos.py`](./03-dicionarios-e-conjuntos/01_agenda_contatos.py) | 🛠️&nbsp;Workshop |
+
 
 
 
