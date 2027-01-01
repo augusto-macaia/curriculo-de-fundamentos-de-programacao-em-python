@@ -7,7 +7,7 @@
 >
 > **Instituição:** [freeCodeCamp](https://freecodecamp.org)
 >
-> **Desenvolvido por:** [Augusto Macaia](https://freecodecamp.org)
+> **Desenvolvido por:** [Augusto Macaia](https://www.freecodecamp.org/augusto_macaia)
 >
 > **Nota sobre o idioma:** Embora a documentação e a organização deste repositório estejam em português, o código-fonte (variáveis, funções e estruturas) está escrito em inglês. Esta escolha segue as boas práticas internacionais de programação e reflete o idioma original do currículo do freeCodeCamp.
 
