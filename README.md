@@ -81,3 +81,15 @@
 | *01* | Depurar um validador de ISBN | [`01_validador_isbn.py`](./05-tratamento-de-erros/01_validador_isbn.py) | 🧪&nbsp;Lab |
 | *02* | Criar um processador de pedidos | [`02_processador_pedidos.py`](./05-tratamento-de-erros/02_processador_pedidos.py) | 🧪&nbsp;Lab |
 
+## 06. Classes e Objetos
+
+### 🧊 Projetos e Exercícios Práticos
+
+| # | Atividade | Ficheiro | Tipo |
+| :--- | :--- | :--- | :--- |
+| *01* | Crie um inventário de instrumentos musicais | [`01_inventario_instrumentos_musicais.py`](./06-classes-e-objetos/01_inventario_instrumentos_musicais.py) | 🛠️&nbsp;Workshop |
+| *02* | Classe Construindo um Planeta | [`02_classe_construindo_planeta.py`](./06-classes-e-objetos/02_classe_construindo_planeta.py) | 🧪&nbsp;Lab |
+| *03* | Crie um simulador de e-mail | [`03_simulador_email.py`](./06-classes-e-objetos/03_simulador_email.py) | 🛠️&nbsp;Workshop |
+| *04* | Crie um aplicativo de orçamento | [`04_aplicativo_orcamento.py`](./06-classes-e-objetos/04_aplicativo_orcamento.py) | 🧪&nbsp;Lab |
+
+
