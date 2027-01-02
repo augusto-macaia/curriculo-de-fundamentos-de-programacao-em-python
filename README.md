@@ -72,9 +72,12 @@
 | *01* | Criar um Validador de Dados Médicos | [`01_validador_dados_medicos.py`](./04-modulos-e-biblioteca-padrao/01_validador_dados_medicos.py) | 🛠️&nbsp;Workshop |
 | *02* | Criar um gerenciador de configuração de usuários | [`02_gerenciador_configuracao_usuarios.py`](./04-modulos-e-biblioteca-padrao/02_gerenciador_configuracao_usuarios.py) | 🧪&nbsp;Lab |
 
+## 05. Tratamento de Erros
 
+### 🔍 Projetos e Exercícios Práticos
 
-
-
-
+| # | Atividade | Ficheiro | Tipo |
+| :--- | :--- | :--- | :--- |
+| *01* | Depurar um validador de ISBN | [`01_validador_isbn.py`](./05-tratamento-de-erros/01_validador_isbn.py) | 🧪&nbsp;Lab |
+| *02* | Criar um processador de pedidos | [`02_processador_pedidos.py`](./05-tratamento-de-erros/02_processador_pedidos.py) | 🧪&nbsp;Lab |
 
