@@ -105,5 +105,23 @@
 | *05* | Criar uma interface de jogador | [`05_interface_jogador.py`](./07-programacao-orientada-a-objetos/05_interface_jogador.py) | 🧪&nbsp;Lab |
 | *06* | Construa uma calculadora de área de polígonos | [`06_calculadora_area_poligonos.py`](./07-programacao-orientada-a-objetos/06_calculadora_area_poligonos.py) | 🧪&nbsp;Lab |
 
+## 🏆 08. Exame de Certificação em Fundamentos de Programação Python
+
+<table>
+  <tr>
+    <td width="45%" align="center">
+      <img src="./certificacao-python.png" alt="freeCodeCamp Python Certification" width="100%">
+    </td>
+    <td width="55%">
+      <h3>Certificação Oficial freeCodeCamp</h3>
+      <p>Avaliação final e projeto prático integrador que validam o domínio dos fundamentos da linguagem Python, estruturas de dados, tratamento de erros e Programação Orientada a Objetos (POO).</p>
+      <p>
+        <img src="./btn-certificado.svg" alt="Certificado Concluído" height="34"> &nbsp;
+        <a href="./08-projeto-certificacao-final"><img src="./btn-projeto.svg" alt="Aceder à Pasta do Projeto" height="34"></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
 
 
