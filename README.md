@@ -116,12 +116,15 @@
       <h3>Certificação Oficial freeCodeCamp</h3>
       <p>Avaliação final e projeto prático integrador que validam o domínio dos fundamentos da linguagem Python, estruturas de dados, tratamento de erros e Programação Orientada a Objetos (POO).</p>
       <p>
-        <img src="./btn-certificado.svg" alt="Certificado Concluído" height="34"> &nbsp;
-        <a href="./08-projeto-certificacao-final"><img src="./btn-projeto.svg" alt="Aceder à Pasta do Projeto" height="34"></a>
+        <kbd>🎓 Certificado: ✅ Concluído</kbd> &nbsp;
+        <a href="./08-projeto-certificacao-final"><kbd>📁 Projeto Final: Aceder à Pasta</kbd></a>
       </p>
     </td>
   </tr>
 </table>
+
+
+
 
 
 
